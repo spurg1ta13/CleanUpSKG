@@ -2,8 +2,8 @@ import { Facebook, Instagram } from "lucide-react";
 import { Link } from "react-router-dom";
 import TikTokIcon from "@/components/icons/TikTokIcon";
 import { useLanguage } from "@/i18n/LanguageContext";
-import logo from "@/assets/logo-white-bg-optimized.webp";
-import logoSmall from "@/assets/logo-white-bg-optimized-160.webp";
+import logo from "@/assets/cleanup-logo-200.webp.asset.json";
+import logoSmall from "@/assets/cleanup-logo-160.webp.asset.json";
 import { SHOW_PRICING } from "@/config/featureFlags";
 
 const FACEBOOK_URL = "https://www.facebook.com/cleanup.skg";
@@ -40,7 +40,7 @@ const Footer = () => {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-[clamp(1.5rem,3vw,2.5rem)] mb-[clamp(1.5rem,3vw,2.5rem)] items-start">
           <div>
             <Link to="/">
-              <img src={logoSmall} srcSet={`${logoSmall} 160w, ${logo} 200w`} sizes="(max-width: 768px) 64px, 80px" alt={t("alt", "logo")} className="h-[clamp(64px,5vw,80px)] w-auto mb-[clamp(0.5rem,1.5vw,1rem)] rounded-full" width={80} height={80} loading="lazy" decoding="async" />
+              <img src={logoSmall.url} srcSet={`${logoSmall.url} 160w, ${logo.url} 200w`} sizes="(max-width: 768px) 64px, 80px" alt={t("alt", "logo")} className="h-[clamp(64px,5vw,80px)] w-auto mb-[clamp(0.5rem,1.5vw,1rem)] rounded-full" width={80} height={80} loading="lazy" decoding="async" />
             </Link>
             <p className="text-sm opacity-90 leading-relaxed">{t("footer", "description")}</p>
           </div>

@@ -4,8 +4,8 @@ import { Link, useNavigate } from "react-router-dom";
 import TikTokIcon from "@/components/icons/TikTokIcon";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { Lang } from "@/i18n/translations";
-import logo from "@/assets/logo-white-bg-optimized.webp";
-import logoSmall from "@/assets/logo-white-bg-optimized-160.webp";
+import logo from "@/assets/cleanup-logo-200.webp.asset.json";
+import logoSmall from "@/assets/cleanup-logo-160.webp.asset.json";
 import { SHOW_PRICING } from "@/config/featureFlags";
 
 const FACEBOOK_URL = "https://www.facebook.com/cleanup.skg";
@@ -108,7 +108,7 @@ const Navbar = () => {
     <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur border-b">
       <div className="container mx-auto px-4 flex items-center justify-between h-20 py-2">
         <Link to="/" onClick={(e) => { if (window.location.pathname === "/") { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); window.history.replaceState(null, "", "/"); } }} className="flex items-center">
-          <img src={logoSmall} srcSet={`${logoSmall} 160w, ${logo} 200w`} sizes="(max-width: 768px) 48px, 64px" alt={t("alt", "logoNav")} className="h-[clamp(48px,4vw,64px)] w-auto bg-white rounded-sm" width={64} height={64} fetchPriority="high" />
+          <img src={logoSmall.url} srcSet={`${logoSmall.url} 160w, ${logo.url} 200w`} sizes="(max-width: 768px) 48px, 64px" alt={t("alt", "logoNav")} className="h-[clamp(48px,4vw,64px)] w-auto bg-white rounded-sm" width={64} height={64} fetchPriority="high" />
         </Link>
 
         {/* Desktop */}
